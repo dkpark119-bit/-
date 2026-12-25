@@ -1,0 +1,22 @@
+name: CustomFishingPlugin
+version: 1.0.0
+main: com.customfishing.CustomFishingPlugin
+api-version: '1.21'
+softdepend: [Vault]
+description: Paper 1.21.11 커스텀 낚시 / 낚시대 강화 / 지역 / 도감 / 상점 / 낚시대회 플러그인
+
+commands:
+  낚시:
+    description: 커스텀 낚시 기본 명령어
+    aliases: [fishing, fish]
+  낚시대:
+    description: 커스텀 낚시대 및 강화서 관리 명령어
+    aliases: [rod, fishingrod]
+  낚시대회:
+    description: 낚시대회 관리 및 순위 확인 명령어
+    aliases: [fishcontest, fcontest]
+
+permissions:
+  customfishing.admin:
+    description: 낚시 플러그인 관리자 권한
+    default: op
